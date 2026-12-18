@@ -1,4 +1,4 @@
-# trishita-dhar-
+# trishita-dhar
 My personal developer profile 
 Hi, I'm Trishita Dhar! 👋
 
